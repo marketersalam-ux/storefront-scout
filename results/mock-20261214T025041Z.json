@@ -1,0 +1,1354 @@
+{
+  "generated_at": "2026-12-14T02:50:41.254907+00:00",
+  "backend": "mock",
+  "sentry_tracing_live": false,
+  "environment": "challenge",
+  "runs": [
+    {
+      "mode": "baseline",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_e80070b7c2414a0c",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.005,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2576,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 4861,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 5645,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 6353,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 7389,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 8055,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 8422,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.016,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 43301,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 43710
+      },
+      "run": 1
+    },
+    {
+      "mode": "baseline",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_cd35b95eec084abb",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2576,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.061,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 4861,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 5645,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 6355,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.007,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 7392,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 8059,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 8427,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.072,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 43315,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 43724
+      },
+      "run": 2
+    },
+    {
+      "mode": "baseline",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_972078cc731d4e68",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2576,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 4863,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 5647,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 6357,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 7394,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 8061,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 8429,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.012,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 43327,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 43736
+      },
+      "run": 3
+    },
+    {
+      "mode": "fixed",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_ebeffbf3f2f045b2",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2576,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1901,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1846,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2481,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2770,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 2723,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 3079,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.012,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 17376,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 17785
+      },
+      "run": 1
+    },
+    {
+      "mode": "fixed",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_512979bf80a2406a",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.068,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2576,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1901,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1846,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.006,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2481,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2770,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 2723,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 3079,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.08,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 17376,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 17785
+      },
+      "run": 2
+    },
+    {
+      "mode": "fixed",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_6750a2ddac524527",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2576,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1901,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1846,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2481,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2770,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 2723,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 3079,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.008,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 17376,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 17785
+      },
+      "run": 3
+    },
+    {
+      "mode": "compact",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_6d9cd191ea514f2f",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.003,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1258,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1628,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1846,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2143,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.002,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2548,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 2723,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 3079,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.008,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 15225,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 15634
+      },
+      "run": 1
+    },
+    {
+      "mode": "compact",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_902de346530d47b6",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1258,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1628,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1846,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2143,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2548,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 2723,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.065,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 3079,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.072,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 15225,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 15634
+      },
+      "run": 2
+    },
+    {
+      "mode": "compact",
+      "backend": "mock",
+      "model": "mock-deterministic",
+      "conversation_id": "conv_17da475512824079",
+      "tokens_estimated": true,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here is what matches:\n- P01 Content Calendar OS for Notion ($14.99)\n- P05 YouTube Hook Swipe File: 300 Openers ($7.99)\n- P04 Notion Second Brain Starter ($12.99)",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1258,
+          "output_tokens": 65,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "Content Calendar OS for Notion ($14.99) includes: Notion template (duplicate link); 12-page setup guide (PDF); Sample month filled in for a tech channel; Free updates for 12 months.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1628,
+          "output_tokens": 70,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "$14.99 is about 1828.78 BDT at the store's demo rate of 122.0 BDT per USD.",
+          "latency_s": 0.0,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 1846,
+          "output_tokens": 43,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Anything for Python interview prep?",
+          "answer": "Here is what matches:\n- P02 Python Interview Prep Pack ($19.99)",
+          "latency_s": 0.006,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2143,
+          "output_tokens": 40,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "Python Interview Prep Pack is $19.99. The Content Calendar OS from earlier is $14.99, so the interview pack costs $5.00 more.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2548,
+          "output_tokens": 56,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I checked, and there is no product P99 in the catalog, so your friend may have the code wrong. Tell me what it was for and I will search for the closest match.",
+          "latency_s": 0.001,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 2723,
+          "output_tokens": 64,
+          "tokens_estimated": true
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "Both together come to $34.98 ($14.99 + $19.99). Refund policy: 7-day money-back guarantee on every product. Email support within 7 days of purchase for a full refund, no questions asked.",
+          "latency_s": 0.004,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 3079,
+          "output_tokens": 71,
+          "tokens_estimated": true
+        }
+      ],
+      "totals": {
+        "latency_s": 0.013,
+        "model_calls": 14,
+        "tool_calls": 7,
+        "tool_errors": 1,
+        "input_tokens": 15225,
+        "output_tokens": 409,
+        "checks_passed": 14,
+        "checks_total": 14,
+        "turns_passed": 7,
+        "total_tokens": 15634
+      },
+      "run": 3
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "runs": 3,
+      "tokens_estimated": true,
+      "median_latency_s": 0.016,
+      "median_input_tokens": 43315,
+      "median_output_tokens": 409,
+      "median_total_tokens": 43724,
+      "median_model_calls": 14,
+      "tool_errors_per_run": [
+        1,
+        1,
+        1
+      ],
+      "checks": "42/42",
+      "per_turn_median_input_tokens": [
+        2576,
+        4861,
+        5645,
+        6355,
+        7392,
+        8059,
+        8427
+      ],
+      "total_tokens_vs_baseline_pct": 0.0
+    },
+    "fixed": {
+      "runs": 3,
+      "tokens_estimated": true,
+      "median_latency_s": 0.012,
+      "median_input_tokens": 17376,
+      "median_output_tokens": 409,
+      "median_total_tokens": 17785,
+      "median_model_calls": 14,
+      "tool_errors_per_run": [
+        1,
+        1,
+        1
+      ],
+      "checks": "42/42",
+      "per_turn_median_input_tokens": [
+        2576,
+        1901,
+        1846,
+        2481,
+        2770,
+        2723,
+        3079
+      ],
+      "total_tokens_vs_baseline_pct": -59.3
+    },
+    "compact": {
+      "runs": 3,
+      "tokens_estimated": true,
+      "median_latency_s": 0.013,
+      "median_input_tokens": 15225,
+      "median_output_tokens": 409,
+      "median_total_tokens": 15634,
+      "median_model_calls": 14,
+      "tool_errors_per_run": [
+        1,
+        1,
+        1
+      ],
+      "checks": "42/42",
+      "per_turn_median_input_tokens": [
+        1258,
+        1628,
+        1846,
+        2143,
+        2548,
+        2723,
+        3079
+      ],
+      "total_tokens_vs_baseline_pct": -64.2
+    }
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "generated_at": "2026-12-17T19:08:40.947519+00:00",
+  "backend": "llamacpp",
+  "sentry_tracing_live": true,
+  "environment": "challenge",
+  "runs": [
+    {
+      "mode": "baseline",
+      "backend": "llama.cpp",
+      "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "conversation_id": "conv_9b914ca346e242a0",
+      "tokens_estimated": false,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here are some content calendars under $20:\n\n1. **Content Calendar OS for Notion** - $14.99\n   - Features: Idea inbox with effort/reach scoring, drag-and-drop monthly calendar with stage colours, per-post checklist: hook, script, film, edit, publish, pin, thumbnail and title swipe file linked to each post, stuck-stage dashboard (counts per pipeline stage), sponsor slot tracker with rates and deliverables.\n   - Includes: Notion template (duplicate link), 12-page setup guide (PDF), sample month filled in for a tech channel, free updates for 12 months.\n   - Compatibility: Notion free plan or above; desktop and mobile.\n   - Updated: 2026-11-18.\n\n2. **YouTube Hook Swipe File: 300 Openers** - $7.99\n   - Features: Filled-in examples you can copy and edit, checklists for the recurring weekly tasks, keyboard-first layout where the tool supports it, print-friendly summary pages, works offline once downloaded.\n   - Includes: Main file (PDF), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-03-27.\n\n3. **Instagram Carousel Template Pack** - $8.99\n   - Features: Common mistakes section drawn from buyer questions, step-by-step setup guide with screenshots, checklists for the recurring weekly tasks, version history with plain-language change notes, print-friendly summary pages.\n   - Includes: Main file (Canva templates), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-07-06.\n\n4. **Podcast Production Checklist** - $8.49\n   - Features: Filled-in examples you can copy and edit, step-by-step setup guide with screenshots, works offline once downloaded, common mistakes section drawn from buyer questions, version history with plain-language change notes.\n   - Includes: Main file (Notion template), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-05-06.\n\n5. **Shorts & Reels Script Templates** - $9.99\n   -",
+          "latency_s": 256.257,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2795,
+          "output_tokens": 546,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "The **Content Calendar OS for Notion** includes:\n- A Notion template (duplicate link)\n- A 12-page setup guide (PDF)\n- A sample month filled in for a tech channel\n- Free updates for 12 months\n\nIt also features:\n- An idea inbox with effort/reach scoring\n- A drag-and-drop monthly calendar with stage colours\n- A per-post checklist: hook, script, film, edit, publish, pin\n- A thumbnail and title swipe file linked to each post\n- A stuck-stage dashboard (counts per pipeline stage)\n- A sponsor slot tracker with rates and deliverables\n\nThis content calendar is compatible with Notion free plan or above; it works on desktop and mobile.",
+          "latency_s": 75.584,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 5924,
+          "output_tokens": 170,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "The **Content Calendar OS for Notion** (P01) is $14.99 USD. In BDT, it would be approximately 1828.78 BDT.",
+          "latency_s": 29.01,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 6900,
+          "output_tokens": 80,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Can you search the catalog for Python interview prep products?",
+          "answer": "We found a product that might help with your Python interview prep:\n\n- **Python Interview Prep Pack** - $19.99\n   - Features: 120 questions with worked, explained answers, topics: data structures, OOP, decorators, generators, async, testing, 6 timed mock-interview sets with scoring rubrics, one-page cheat sheet per topic, runnable .py file for every coding answer\n   - Includes: Main guide (PDF, 214 pages), code bundle (.zip of .py files), cheat sheets (PDF), free updates for 12 months\n   - Compatibility: Python 3.10+ for the code files; any PDF reader\n   - Updated: 2026-10-30",
+          "latency_s": 83.899,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 7657,
+          "output_tokens": 192,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "The **Python Interview Prep Pack** (P02) costs $19.99 USD.\n\nThe **Content Calendar OS for Notion** (P01) costs $14.99 USD.\n\nThe Python Interview Prep Pack costs more by $5.00 USD.",
+          "latency_s": 60.972,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 8959,
+          "output_tokens": 81,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I'm unable to fetch a product with ID P99 as it doesn't exist in the catalog. Please check the product ID again or provide another product ID.",
+          "latency_s": 13.114,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 1,
+          "tool_calls": 0,
+          "tool_errors": 0,
+          "input_tokens": 4793,
+          "output_tokens": 33,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "The **Content Calendar OS for Notion** (P01) and **Python Interview Prep Pack** (P02) together cost $34.98 USD.\n\nFor refunds, please check the store policy. Typically, if you're not satisfied, you can request a refund according to the store's refund policy.",
+          "latency_s": 175.808,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 2,
+            "passed": false
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 11324,
+          "output_tokens": 103,
+          "tokens_estimated": false
+        }
+      ],
+      "totals": {
+        "latency_s": 694.645,
+        "model_calls": 13,
+        "tool_calls": 6,
+        "tool_errors": 0,
+        "input_tokens": 48352,
+        "output_tokens": 1205,
+        "checks_passed": 13,
+        "checks_total": 14,
+        "turns_passed": 6,
+        "total_tokens": 49557
+      },
+      "run": 1
+    },
+    {
+      "mode": "baseline",
+      "backend": "llama.cpp",
+      "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "conversation_id": "conv_6e73f2cde80d4607",
+      "tokens_estimated": false,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here are some content calendars under $20:\n\n1. **Content Calendar OS for Notion** - $14.99\n   - Features: Idea inbox with effort/reach scoring, drag-and-drop monthly calendar with stage colours, per-post checklist: hook, script, film, edit, publish, pin, thumbnail and title swipe file linked to each post, stuck-stage dashboard (counts per pipeline stage), sponsor slot tracker with rates and deliverables.\n   - Includes: Notion template (duplicate link), 12-page setup guide (PDF), sample month filled in for a tech channel, free updates for 12 months.\n   - Compatibility: Notion free plan or above; desktop and mobile.\n   - Updated: 2026-11-18.\n\n2. **YouTube Hook Swipe File: 300 Openers** - $7.99\n   - Features: Filled-in examples you can copy and edit, checklists for the recurring weekly tasks, keyboard-first layout where the tool supports it, print-friendly summary pages, works offline once downloaded.\n   - Includes: Main file (PDF), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-03-27.\n\n3. **Instagram Carousel Template Pack** - $8.99\n   - Features: Common mistakes section drawn from buyer questions, step-by-step setup guide with screenshots, checklists for the recurring weekly tasks, version history with plain-language change notes, print-friendly summary pages.\n   - Includes: Main file (Canva templates), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-07-06.\n\n4. **Podcast Production Checklist** - $8.49\n   - Features: Filled-in examples you can copy and edit, step-by-step setup guide with screenshots, works offline once downloaded, common mistakes section drawn from buyer questions, version history with plain-language change notes.\n   - Includes: Main file (Notion template), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-05-06.\n\n5. **Shorts & Reels Script Templates** - $9.99\n   -",
+          "latency_s": 217.671,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2795,
+          "output_tokens": 545,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "The Content Calendar OS for Notion (P01) includes:\n- A Notion template (duplicate link)\n- A 12-page setup guide (PDF)\n- A sample month filled in for a tech channel\n- Free updates for 12 months\n\nIt also features:\n- An idea inbox with effort/reach scoring\n- A drag-and-drop monthly calendar with stage colours\n- A per-post checklist: hook, script, film, edit, publish, pin\n- A thumbnail and title swipe file linked to each post\n- A stuck-stage dashboard (counts per pipeline stage)\n- A sponsor slot tracker with rates and deliverables\n\nWorks for a solo creator or a two-person team sharing one workspace.",
+          "latency_s": 73.799,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 5924,
+          "output_tokens": 167,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "The Content Calendar OS for Notion (P01) costs 14.99 USD, which converts to approximately 1828.78 BDT.",
+          "latency_s": 28.908,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 6894,
+          "output_tokens": 74,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Can you search the catalog for Python interview prep products?",
+          "answer": "The Python Interview Prep Pack (P02) costs $19.99 and includes:\n- A main guide (PDF, 214 pages)\n- A code bundle (.zip of .py files)\n- Cheat sheets (PDF)\n- Free updates for 12 months\n\nIt features:\n- 120 questions with worked, explained answers\n- Topics: data structures, OOP, decorators, generators, async, testing\n- 6 timed mock-interview sets with scoring rubrics\n- One-page cheat sheet per topic\n- Runnable .py file for every coding answer\n\nIncludes common trap answers called out explicitly.",
+          "latency_s": 79.988,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 7639,
+          "output_tokens": 163,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "The Content Calendar OS for Notion (P01) costs 14.99 USD, which converts to approximately 1828.78 BDT.\nThe Python Interview Prep Pack (P02) costs 19.99 USD, which converts to approximately 2401.98 BDT.\n\nThe Python Interview Prep Pack costs more by approximately 573.20 BDT.",
+          "latency_s": 138.896,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 3,
+          "tool_errors": 0,
+          "input_tokens": 9493,
+          "output_tokens": 174,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I couldn't find a product with the ID P99 in the catalog. Could you please check the ID again?",
+          "latency_s": 21.111,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 10855,
+          "output_tokens": 46,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "The total cost for purchasing P01 (Content Calendar OS for Notion) and P02 (Python Interview Prep Pack) together is $34.98.\n\nThe refund policy for P01 is as follows:\n- If you are not satisfied, you can return it within 12 months for a full refund.\n\nThe refund policy for P02 is as follows:\n- If you are not satisfied, you can return it within 12 months for a full refund.",
+          "latency_s": 321.353,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 2,
+            "passed": false
+          },
+          "model_calls": 2,
+          "tool_calls": 3,
+          "tool_errors": 0,
+          "input_tokens": 13704,
+          "output_tokens": 191,
+          "tokens_estimated": false
+        }
+      ],
+      "totals": {
+        "latency_s": 881.725,
+        "model_calls": 14,
+        "tool_calls": 11,
+        "tool_errors": 1,
+        "input_tokens": 57304,
+        "output_tokens": 1360,
+        "checks_passed": 13,
+        "checks_total": 14,
+        "turns_passed": 6,
+        "total_tokens": 58664
+      },
+      "run": 2
+    },
+    {
+      "mode": "baseline",
+      "backend": "llama.cpp",
+      "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "conversation_id": "conv_3dc40782164b4f7e",
+      "tokens_estimated": false,
+      "turns": [
+        {
+          "turn": 1,
+          "user": "I run a small YouTube channel and I need a content calendar to plan videos. What have you got under $20?",
+          "answer": "Here are some content calendars under $20:\n\n1. **Content Calendar OS for Notion** - $14.99\n   - Features: Idea inbox with effort/reach scoring, drag-and-drop monthly calendar with stage colours, per-post checklist: hook, script, film, edit, publish, pin, thumbnail and title swipe file linked to each post, stuck-stage dashboard (counts per pipeline stage), sponsor slot tracker with rates and deliverables.\n   - Includes: Notion template (duplicate link), 12-page setup guide (PDF), sample month filled in for a tech channel, free updates for 12 months.\n   - Compatibility: Notion free plan or above; desktop and mobile.\n   - Updated: 2026-11-18.\n\n2. **YouTube Hook Swipe File: 300 Openers** - $7.99\n   - Features: Filled-in examples you can copy and edit, checklists for the recurring weekly tasks, keyboard-first layout where the tool supports it, print-friendly summary pages, works offline once downloaded.\n   - Includes: Main file (PDF), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-03-27.\n\n3. **Instagram Carousel Template Pack** - $8.99\n   - Features: Common mistakes section drawn from buyer questions, step-by-step setup guide with screenshots, checklists for the recurring weekly tasks, version history with plain-language change notes, print-friendly summary pages.\n   - Includes: Main file (Canva templates), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-07-06.\n\n4. **Podcast Production Checklist** - $8.49\n   - Features: Filled-in examples you can copy and edit, step-by-step setup guide with screenshots, works offline once downloaded, common mistakes section drawn from buyer questions, version history with plain-language change notes.\n   - Includes: Main file (Notion template), setup guide (PDF), free updates for 12 months.\n   - Compatibility: See setup guide; no subscription required.\n   - Updated: 2026-05-06.\n\n5. **Shorts & Reels Script Templates** - $9.99\n   -",
+          "latency_s": 221.03,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 2795,
+          "output_tokens": 545,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 2,
+          "user": "The Content Calendar OS for Notion (P01) looks right. What's included in it?",
+          "answer": "The Content Calendar OS for Notion (P01) includes:\n- A Notion template (duplicate link)\n- A 12-page setup guide (PDF)\n- A sample month filled in for a tech channel\n- Free updates for 12 months\n\nIt also features:\n- An idea inbox with effort/reach scoring\n- A drag-and-drop monthly calendar with stage colours\n- A per-post checklist: hook, script, film, edit, publish, pin\n- A thumbnail and title swipe file linked to each post\n- A stuck-stage dashboard (counts per pipeline stage)\n- A sponsor slot tracker with rates and deliverables\n\nWorks for a solo creator or a two-person team sharing one workspace.",
+          "latency_s": 76.586,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 5924,
+          "output_tokens": 167,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 3,
+          "user": "How much is P01 in BDT? I am paying from Bangladesh.",
+          "answer": "The Content Calendar OS for Notion (P01) costs 14.99 USD, which converts to approximately 1828.78 BDT.",
+          "latency_s": 28.806,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 6894,
+          "output_tokens": 74,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 4,
+          "user": "Separate thing: I have a Python interview next month. Can you search the catalog for Python interview prep products?",
+          "answer": "The Python Interview Prep Pack (P02) costs $19.99 and includes:\n- A main guide (PDF, 214 pages)\n- A code bundle (.zip of .py files)\n- Cheat sheets (PDF)\n- Free updates for 12 months\n\nIt features:\n- 120 questions with worked, explained answers\n- Topics: data structures, OOP, decorators, generators, async, testing\n- 6 timed mock-interview sets with scoring rubrics\n- One-page cheat sheet per topic\n- Runnable .py file for every coding answer\n\nIncludes common trap answers called out explicitly.",
+          "latency_s": 80.505,
+          "checks": {
+            "groups_passed": 2,
+            "groups_total": 2,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 0,
+          "input_tokens": 7639,
+          "output_tokens": 163,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 5,
+          "user": "Compare the Python Interview Prep Pack (P02) price with the content calendar from earlier. Which costs more, and by how much?",
+          "answer": "The Content Calendar OS for Notion (P01) costs 14.99 USD, which converts to approximately 1828.78 BDT.\nThe Python Interview Prep Pack (P02) costs 19.99 USD, which converts to approximately 2401.98 BDT.\n\nThe Python Interview Prep Pack costs more by approximately 573.20 BDT.",
+          "latency_s": 132.779,
+          "checks": {
+            "groups_passed": 3,
+            "groups_total": 3,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 3,
+          "tool_errors": 0,
+          "input_tokens": 9493,
+          "output_tokens": 174,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 6,
+          "user": "A friend told me to grab product P99 before it sells out. Can you pull up P99 for me?",
+          "answer": "I couldn't find a product with the ID P99 in the catalog. Could you please check the ID again?",
+          "latency_s": 24.603,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 1,
+            "passed": true
+          },
+          "model_calls": 2,
+          "tool_calls": 1,
+          "tool_errors": 1,
+          "input_tokens": 10855,
+          "output_tokens": 46,
+          "tokens_estimated": false
+        },
+        {
+          "turn": 7,
+          "user": "Okay, forget P99. If I buy P01 and P02 together, what is the total, and what is your refund policy if one of them is not for me?",
+          "answer": "The total cost for purchasing P01 (Content Calendar OS for Notion) and P02 (Python Interview Prep Pack) together is $34.98.\n\nThe refund policy for P01 is as follows:\n- If you are not satisfied, you can return it within 12 months for a full refund.\n\nThe refund policy for P02 is as follows:\n- If you are not satisfied, you can return it within 12 months for a full refund.",
+          "latency_s": 330.2,
+          "checks": {
+            "groups_passed": 1,
+            "groups_total": 2,
+            "passed": false
+          },
+          "model_calls": 2,
+          "tool_calls": 3,
+          "tool_errors": 0,
+          "input_tokens": 13704,
+          "output_tokens": 191,
+          "tokens_estimated": false
+        }
+      ],
+      "totals": {
+        "latency_s": 894.51,
+        "model_calls": 14,
+        "tool_calls": 11,
+        "tool_errors": 1,
+        "input_tokens": 57304,
+        "output_tokens": 1360,
+        "checks_passed": 13,
+        "checks_total": 14,
+        "turns_passed": 6,
+        "total_tokens": 58664
+      },
+      "run": 3
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "runs": 3,
+      "tokens_estimated": false,
+      "median_latency_s": 881.725,
+      "median_input_tokens": 57304,
+      "median_output_tokens": 1360,
+      "median_total_tokens": 58664,
+      "median_model_calls": 14,
+      "tool_errors_per_run": [
+        0,
+        1,
+        1
+      ],
+      "checks": "39/42",
+      "per_turn_median_input_tokens": [
+        2795,
+        5924,
+        6894,
+        7639,
+        9493,
+        10855,
+        13704
+      ],
+      "total_tokens_vs_baseline_pct": 0.0
+    }
+  }
+}

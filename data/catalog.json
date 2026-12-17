@@ -1,0 +1,1205 @@
+[
+  {
+    "id": "P01",
+    "name": "Content Calendar OS for Notion",
+    "category": "content planning",
+    "price_usd": 14.99,
+    "rating": 4.8,
+    "sales": 1240,
+    "format": "Notion template",
+    "description": "A Notion workspace for planning a month of content in one sitting. Ideas land in a capture inbox, get scored on effort and expected reach, and move onto a calendar that shows filming days, editing days and publish days in different colours. Each post carries its hook, script outline, thumbnail notes and a checklist that runs from recording to the pinned comment. A small dashboard counts how many posts are stuck in each stage, so a bottleneck is visible before the week runs out. Works for a solo creator or a two-person team sharing one workspace.",
+    "features": [
+      "Idea inbox with effort/reach scoring",
+      "Drag-and-drop monthly calendar with stage colours",
+      "Per-post checklist: hook, script, film, edit, publish, pin",
+      "Thumbnail and title swipe file linked to each post",
+      "Stuck-stage dashboard (counts per pipeline stage)",
+      "Sponsor slot tracker with rates and deliverables"
+    ],
+    "includes": [
+      "Notion template (duplicate link)",
+      "12-page setup guide (PDF)",
+      "Sample month filled in for a tech channel",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "Notion free plan or above; desktop and mobile",
+    "updated": "2026-11-18",
+    "changelog": [
+      "v2.3 (2026-11-18): sponsor tracker, stuck-stage dashboard",
+      "v2.2 (2026-09-02): thumbnail swipe file",
+      "v2.1 (2026-06-14): mobile quick-capture view"
+    ],
+    "faq": [
+      {
+        "q": "Does it work on the Notion free plan?",
+        "a": "Yes. Every database stays inside free-plan limits."
+      },
+      {
+        "q": "Can I use it for a team?",
+        "a": "Yes, invite teammates to the duplicated workspace."
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "name": "Python Interview Prep Pack",
+    "category": "programming",
+    "price_usd": 19.99,
+    "rating": 4.7,
+    "sales": 860,
+    "format": "PDF + code files",
+    "description": "A focused prep pack for Python interviews: 120 questions with worked answers, ordered from warm-up syntax checks to the design questions that usually end a loop. Every answer explains the trade-off the interviewer is listening for, not just the code. Includes timed mock sets, a one-page cheat sheet per topic, and runnable .py files for every coding answer so you can break them and fix them yourself.",
+    "features": [
+      "120 questions with worked, explained answers",
+      "Topics: data structures, OOP, decorators, generators, async, testing",
+      "6 timed mock-interview sets with scoring rubrics",
+      "One-page cheat sheet per topic",
+      "Runnable .py file for every coding answer",
+      "Common trap answers called out explicitly"
+    ],
+    "includes": [
+      "Main guide (PDF, 214 pages)",
+      "Code bundle (.zip of .py files)",
+      "Cheat sheets (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "Python 3.10+ for the code files; any PDF reader",
+    "updated": "2026-10-30",
+    "changelog": [
+      "v3.0 (2026-10-30): async chapter rewritten, 20 new questions",
+      "v2.4 (2026-07-11): scoring rubrics for mock sets"
+    ],
+    "faq": [
+      {
+        "q": "Is it for beginners?",
+        "a": "You should be comfortable writing basic Python first."
+      },
+      {
+        "q": "Do the answers run?",
+        "a": "Yes, every coding answer ships as a runnable file."
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "name": "Freelance Invoice & Tax Tracker",
+    "category": "freelancing",
+    "price_usd": 9.99,
+    "rating": 4.3,
+    "sales": 195,
+    "format": "Spreadsheet",
+    "description": "Built for people who kept rebuilding the same system from scratch. Sections are ordered by how often you will touch them: daily things first, monthly things at the back. Support is by email, usually answered within one working day.",
+    "features": [
+      "Keyboard-first layout where the tool supports it",
+      "Filled-in examples you can copy and edit",
+      "Version history with plain-language change notes",
+      "Step-by-step setup guide with screenshots",
+      "Checklists for the recurring weekly tasks"
+    ],
+    "includes": [
+      "Main file (Spreadsheet)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-09-02",
+    "changelog": [
+      "v1.5: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "name": "Notion Second Brain Starter",
+    "category": "productivity",
+    "price_usd": 12.99,
+    "rating": 4.6,
+    "sales": 2382,
+    "format": "Notion template",
+    "description": "Built for people who kept rebuilding the same system from scratch. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Step-by-step setup guide with screenshots",
+      "Print-friendly summary pages",
+      "Keyboard-first layout where the tool supports it",
+      "Filled-in examples you can copy and edit",
+      "Works offline once downloaded"
+    ],
+    "includes": [
+      "Main file (Notion template)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-03-04",
+    "changelog": [
+      "v1.1: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "name": "YouTube Hook Swipe File: 300 Openers",
+    "category": "content planning",
+    "price_usd": 7.99,
+    "rating": 4.7,
+    "sales": 2366,
+    "format": "PDF",
+    "description": "Built for people who kept rebuilding the same system from scratch. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Filled-in examples you can copy and edit",
+      "Checklists for the recurring weekly tasks",
+      "Keyboard-first layout where the tool supports it",
+      "Print-friendly summary pages",
+      "Works offline once downloaded"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-03-27",
+    "changelog": [
+      "v1.5: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "name": "SQL for Analysts: Query Workbook",
+    "category": "programming",
+    "price_usd": 16.99,
+    "rating": 4.9,
+    "sales": 1589,
+    "format": "PDF + code files",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. Support is by email, usually answered within one working day.",
+    "features": [
+      "Keyboard-first layout where the tool supports it",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions",
+      "Print-friendly summary pages",
+      "Checklists for the recurring weekly tasks"
+    ],
+    "includes": [
+      "Main file (PDF + code files)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-10-06",
+    "changelog": [
+      "v1.1: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "name": "Resume Builder Kit for Developers",
+    "category": "career",
+    "price_usd": 11.99,
+    "rating": 4.6,
+    "sales": 616,
+    "format": "Templates",
+    "description": "A small, opinionated toolkit that does one job properly. Where a judgement call is needed, the guide shows the trade-off and the option most buyers pick, then lets you choose. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Version history with plain-language change notes",
+      "Checklists for the recurring weekly tasks",
+      "Print-friendly summary pages",
+      "Step-by-step setup guide with screenshots",
+      "Filled-in examples you can copy and edit"
+    ],
+    "includes": [
+      "Main file (Templates)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-09-11",
+    "changelog": [
+      "v1.1: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "name": "Habit Tracker with Streak Analytics",
+    "category": "productivity",
+    "price_usd": 6.99,
+    "rating": 4.2,
+    "sales": 1368,
+    "format": "Spreadsheet",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Version history with plain-language change notes",
+      "Works offline once downloaded",
+      "Checklists for the recurring weekly tasks",
+      "Print-friendly summary pages",
+      "Common mistakes section drawn from buyer questions"
+    ],
+    "includes": [
+      "Main file (Spreadsheet)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-07-08",
+    "changelog": [
+      "v1.2: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P09",
+    "name": "Etsy Seller Listing Optimizer",
+    "category": "ecommerce",
+    "price_usd": 13.99,
+    "rating": 4.9,
+    "sales": 1105,
+    "format": "Spreadsheet",
+    "description": "A small, opinionated toolkit that does one job properly. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. Support is by email, usually answered within one working day.",
+    "features": [
+      "Print-friendly summary pages",
+      "Works offline once downloaded",
+      "Checklists for the recurring weekly tasks",
+      "Keyboard-first layout where the tool supports it",
+      "Common mistakes section drawn from buyer questions"
+    ],
+    "includes": [
+      "Main file (Spreadsheet)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-03-16",
+    "changelog": [
+      "v1.0: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "name": "Django SaaS Boilerplate Notes",
+    "category": "programming",
+    "price_usd": 24.99,
+    "rating": 4.2,
+    "sales": 1278,
+    "format": "PDF + code files",
+    "description": "Designed from real weekly use, then cleaned up for other people. Where a judgement call is needed, the guide shows the trade-off and the option most buyers pick, then lets you choose. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Common mistakes section drawn from buyer questions",
+      "Filled-in examples you can copy and edit",
+      "Works offline once downloaded",
+      "Checklists for the recurring weekly tasks",
+      "Keyboard-first layout where the tool supports it"
+    ],
+    "includes": [
+      "Main file (PDF + code files)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-07-15",
+    "changelog": [
+      "v1.4: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P11",
+    "name": "Instagram Carousel Template Pack",
+    "category": "content planning",
+    "price_usd": 8.99,
+    "rating": 4.5,
+    "sales": 1579,
+    "format": "Canva templates",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. Sections are ordered by how often you will touch them: daily things first, monthly things at the back. Support is by email, usually answered within one working day.",
+    "features": [
+      "Common mistakes section drawn from buyer questions",
+      "Step-by-step setup guide with screenshots",
+      "Checklists for the recurring weekly tasks",
+      "Version history with plain-language change notes",
+      "Print-friendly summary pages"
+    ],
+    "includes": [
+      "Main file (Canva templates)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-07-06",
+    "changelog": [
+      "v1.4: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P12",
+    "name": "Personal Finance Dashboard",
+    "category": "finance",
+    "price_usd": 10.99,
+    "rating": 4.7,
+    "sales": 136,
+    "format": "Spreadsheet",
+    "description": "A small, opinionated toolkit that does one job properly. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Checklists for the recurring weekly tasks",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions",
+      "Filled-in examples you can copy and edit",
+      "Print-friendly summary pages"
+    ],
+    "includes": [
+      "Main file (Spreadsheet)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-09-17",
+    "changelog": [
+      "v1.1: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P13",
+    "name": "Git & GitHub Field Guide",
+    "category": "programming",
+    "price_usd": 9.49,
+    "rating": 4.7,
+    "sales": 856,
+    "format": "PDF",
+    "description": "Designed from real weekly use, then cleaned up for other people. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Checklists for the recurring weekly tasks",
+      "Keyboard-first layout where the tool supports it",
+      "Common mistakes section drawn from buyer questions",
+      "Works offline once downloaded",
+      "Print-friendly summary pages"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-09-18",
+    "changelog": [
+      "v1.5: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P14",
+    "name": "Client Onboarding Email Scripts",
+    "category": "freelancing",
+    "price_usd": 5.99,
+    "rating": 4.6,
+    "sales": 2031,
+    "format": "PDF",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. If it does not fit your workflow, the store refund policy applies.",
+    "features": [
+      "Step-by-step setup guide with screenshots",
+      "Keyboard-first layout where the tool supports it",
+      "Works offline once downloaded",
+      "Print-friendly summary pages",
+      "Version history with plain-language change notes"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-01-16",
+    "changelog": [
+      "v1.4: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P15",
+    "name": "Study Planner for Exam Season",
+    "category": "productivity",
+    "price_usd": 6.49,
+    "rating": 4.6,
+    "sales": 1493,
+    "format": "Notion template",
+    "description": "Built for people who kept rebuilding the same system from scratch. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. Support is by email, usually answered within one working day.",
+    "features": [
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions",
+      "Filled-in examples you can copy and edit",
+      "Step-by-step setup guide with screenshots",
+      "Keyboard-first layout where the tool supports it"
+    ],
+    "includes": [
+      "Main file (Notion template)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-06-11",
+    "changelog": [
+      "v1.5: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P16",
+    "name": "Docker Cheatsheet Bundle",
+    "category": "programming",
+    "price_usd": 7.49,
+    "rating": 4.8,
+    "sales": 1803,
+    "format": "PDF",
+    "description": "Designed from real weekly use, then cleaned up for other people. Where a judgement call is needed, the guide shows the trade-off and the option most buyers pick, then lets you choose. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Common mistakes section drawn from buyer questions",
+      "Filled-in examples you can copy and edit",
+      "Print-friendly summary pages",
+      "Works offline once downloaded",
+      "Step-by-step setup guide with screenshots"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-04-05",
+    "changelog": [
+      "v1.2: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P17",
+    "name": "Podcast Production Checklist",
+    "category": "content planning",
+    "price_usd": 8.49,
+    "rating": 4.6,
+    "sales": 1508,
+    "format": "Notion template",
+    "description": "Designed from real weekly use, then cleaned up for other people. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. Support is by email, usually answered within one working day.",
+    "features": [
+      "Filled-in examples you can copy and edit",
+      "Step-by-step setup guide with screenshots",
+      "Works offline once downloaded",
+      "Common mistakes section drawn from buyer questions",
+      "Version history with plain-language change notes"
+    ],
+    "includes": [
+      "Main file (Notion template)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-05-06",
+    "changelog": [
+      "v1.2: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P18",
+    "name": "Cold Email Teardown Library",
+    "category": "marketing",
+    "price_usd": 14.49,
+    "rating": 4.3,
+    "sales": 1882,
+    "format": "PDF",
+    "description": "Designed from real weekly use, then cleaned up for other people. Sections are ordered by how often you will touch them: daily things first, monthly things at the back. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Print-friendly summary pages",
+      "Step-by-step setup guide with screenshots",
+      "Filled-in examples you can copy and edit",
+      "Common mistakes section drawn from buyer questions",
+      "Keyboard-first layout where the tool supports it"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-06-21",
+    "changelog": [
+      "v1.3: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P19",
+    "name": "Figma UI Kit: Dashboard Edition",
+    "category": "design",
+    "price_usd": 21.99,
+    "rating": 4.2,
+    "sales": 297,
+    "format": "Figma file",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. Where a judgement call is needed, the guide shows the trade-off and the option most buyers pick, then lets you choose. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Print-friendly summary pages",
+      "Filled-in examples you can copy and edit",
+      "Works offline once downloaded",
+      "Version history with plain-language change notes",
+      "Checklists for the recurring weekly tasks"
+    ],
+    "includes": [
+      "Main file (Figma file)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-11-10",
+    "changelog": [
+      "v1.1: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P20",
+    "name": "Time Blocking Planner (Printable)",
+    "category": "productivity",
+    "price_usd": 4.99,
+    "rating": 4.3,
+    "sales": 1909,
+    "format": "Printable PDF",
+    "description": "Designed from real weekly use, then cleaned up for other people. Where a judgement call is needed, the guide shows the trade-off and the option most buyers pick, then lets you choose. Support is by email, usually answered within one working day.",
+    "features": [
+      "Works offline once downloaded",
+      "Print-friendly summary pages",
+      "Filled-in examples you can copy and edit",
+      "Checklists for the recurring weekly tasks",
+      "Version history with plain-language change notes"
+    ],
+    "includes": [
+      "Main file (Printable PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-02-11",
+    "changelog": [
+      "v1.5: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P21",
+    "name": "React Hooks Deep-Dive Notes",
+    "category": "programming",
+    "price_usd": 15.99,
+    "rating": 4.3,
+    "sales": 1164,
+    "format": "PDF + code files",
+    "description": "Built for people who kept rebuilding the same system from scratch. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. If it does not fit your workflow, the store refund policy applies.",
+    "features": [
+      "Filled-in examples you can copy and edit",
+      "Checklists for the recurring weekly tasks",
+      "Version history with plain-language change notes",
+      "Print-friendly summary pages",
+      "Step-by-step setup guide with screenshots"
+    ],
+    "includes": [
+      "Main file (PDF + code files)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-11-16",
+    "changelog": [
+      "v1.5: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P22",
+    "name": "Gumroad Launch Playbook",
+    "category": "ecommerce",
+    "price_usd": 17.99,
+    "rating": 4.7,
+    "sales": 1252,
+    "format": "PDF",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. Sections are ordered by how often you will touch them: daily things first, monthly things at the back. Support is by email, usually answered within one working day.",
+    "features": [
+      "Keyboard-first layout where the tool supports it",
+      "Step-by-step setup guide with screenshots",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions",
+      "Filled-in examples you can copy and edit"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-06-21",
+    "changelog": [
+      "v1.2: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P23",
+    "name": "Meeting Notes OS for Notion",
+    "category": "productivity",
+    "price_usd": 9.99,
+    "rating": 4.6,
+    "sales": 2386,
+    "format": "Notion template",
+    "description": "Built for people who kept rebuilding the same system from scratch. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. If it does not fit your workflow, the store refund policy applies.",
+    "features": [
+      "Print-friendly summary pages",
+      "Filled-in examples you can copy and edit",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions",
+      "Keyboard-first layout where the tool supports it"
+    ],
+    "includes": [
+      "Main file (Notion template)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-04-12",
+    "changelog": [
+      "v1.0: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P24",
+    "name": "Excel Formulas Crash Course",
+    "category": "finance",
+    "price_usd": 12.49,
+    "rating": 4.8,
+    "sales": 94,
+    "format": "Video + spreadsheet",
+    "description": "A small, opinionated toolkit that does one job properly. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Step-by-step setup guide with screenshots",
+      "Version history with plain-language change notes",
+      "Checklists for the recurring weekly tasks",
+      "Print-friendly summary pages",
+      "Filled-in examples you can copy and edit"
+    ],
+    "includes": [
+      "Main file (Video + spreadsheet)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-01-10",
+    "changelog": [
+      "v1.0: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P25",
+    "name": "Portfolio Site Template (Astro)",
+    "category": "design",
+    "price_usd": 18.99,
+    "rating": 4.4,
+    "sales": 1927,
+    "format": "Code files",
+    "description": "A small, opinionated toolkit that does one job properly. Sections are ordered by how often you will touch them: daily things first, monthly things at the back. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Print-friendly summary pages",
+      "Step-by-step setup guide with screenshots",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions",
+      "Filled-in examples you can copy and edit"
+    ],
+    "includes": [
+      "Main file (Code files)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-08-12",
+    "changelog": [
+      "v1.3: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P26",
+    "name": "Newsletter Growth Tracker",
+    "category": "marketing",
+    "price_usd": 8.99,
+    "rating": 4.6,
+    "sales": 1598,
+    "format": "Spreadsheet",
+    "description": "Built for people who kept rebuilding the same system from scratch. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Checklists for the recurring weekly tasks",
+      "Filled-in examples you can copy and edit",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions",
+      "Keyboard-first layout where the tool supports it"
+    ],
+    "includes": [
+      "Main file (Spreadsheet)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-10-02",
+    "changelog": [
+      "v1.3: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P27",
+    "name": "Linux Command Line Companion",
+    "category": "programming",
+    "price_usd": 10.49,
+    "rating": 4.4,
+    "sales": 511,
+    "format": "PDF",
+    "description": "Designed from real weekly use, then cleaned up for other people. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Works offline once downloaded",
+      "Common mistakes section drawn from buyer questions",
+      "Keyboard-first layout where the tool supports it",
+      "Filled-in examples you can copy and edit",
+      "Version history with plain-language change notes"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-09-13",
+    "changelog": [
+      "v1.0: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P28",
+    "name": "Brand Identity Worksheet",
+    "category": "design",
+    "price_usd": 11.49,
+    "rating": 4.8,
+    "sales": 2011,
+    "format": "PDF",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. Where a judgement call is needed, the guide shows the trade-off and the option most buyers pick, then lets you choose. Support is by email, usually answered within one working day.",
+    "features": [
+      "Filled-in examples you can copy and edit",
+      "Print-friendly summary pages",
+      "Step-by-step setup guide with screenshots",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-03-08",
+    "changelog": [
+      "v1.4: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P29",
+    "name": "Job Application CRM",
+    "category": "career",
+    "price_usd": 7.99,
+    "rating": 4.6,
+    "sales": 2153,
+    "format": "Notion template",
+    "description": "Built for people who kept rebuilding the same system from scratch. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Works offline once downloaded",
+      "Keyboard-first layout where the tool supports it",
+      "Step-by-step setup guide with screenshots",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions"
+    ],
+    "includes": [
+      "Main file (Notion template)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-07-23",
+    "changelog": [
+      "v1.1: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P30",
+    "name": "Shorts & Reels Script Templates",
+    "category": "content planning",
+    "price_usd": 9.99,
+    "rating": 4.3,
+    "sales": 1316,
+    "format": "PDF",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. Sections are ordered by how often you will touch them: daily things first, monthly things at the back. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Print-friendly summary pages",
+      "Keyboard-first layout where the tool supports it",
+      "Version history with plain-language change notes",
+      "Filled-in examples you can copy and edit",
+      "Checklists for the recurring weekly tasks"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-05-16",
+    "changelog": [
+      "v1.1: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P31",
+    "name": "API Design Review Checklist",
+    "category": "programming",
+    "price_usd": 13.49,
+    "rating": 4.8,
+    "sales": 214,
+    "format": "PDF",
+    "description": "Built for people who kept rebuilding the same system from scratch. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Keyboard-first layout where the tool supports it",
+      "Common mistakes section drawn from buyer questions",
+      "Works offline once downloaded",
+      "Step-by-step setup guide with screenshots",
+      "Checklists for the recurring weekly tasks"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-07-24",
+    "changelog": [
+      "v1.4: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P32",
+    "name": "Small Business Bookkeeping Kit",
+    "category": "finance",
+    "price_usd": 15.49,
+    "rating": 4.7,
+    "sales": 2133,
+    "format": "Spreadsheet",
+    "description": "Designed from real weekly use, then cleaned up for other people. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. Support is by email, usually answered within one working day.",
+    "features": [
+      "Keyboard-first layout where the tool supports it",
+      "Step-by-step setup guide with screenshots",
+      "Checklists for the recurring weekly tasks",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions"
+    ],
+    "includes": [
+      "Main file (Spreadsheet)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-05-15",
+    "changelog": [
+      "v1.2: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P33",
+    "name": "Thumbnail Design Swipe File",
+    "category": "content planning",
+    "price_usd": 6.99,
+    "rating": 4.4,
+    "sales": 667,
+    "format": "PDF",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. Updates are free for a year and land as a fresh download link by email.",
+    "features": [
+      "Checklists for the recurring weekly tasks",
+      "Keyboard-first layout where the tool supports it",
+      "Works offline once downloaded",
+      "Step-by-step setup guide with screenshots",
+      "Version history with plain-language change notes"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-02-23",
+    "changelog": [
+      "v1.2: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P34",
+    "name": "Prompt Library for Marketers",
+    "category": "marketing",
+    "price_usd": 12.99,
+    "rating": 4.6,
+    "sales": 1948,
+    "format": "PDF",
+    "description": "A small, opinionated toolkit that does one job properly. The main workflow is laid out step by step, with the reasoning behind each step kept next to it so you can adapt it instead of copying blindly. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Filled-in examples you can copy and edit",
+      "Common mistakes section drawn from buyer questions",
+      "Keyboard-first layout where the tool supports it",
+      "Checklists for the recurring weekly tasks",
+      "Step-by-step setup guide with screenshots"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-07-19",
+    "changelog": [
+      "v1.2: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P35",
+    "name": "Weekly Review Journal",
+    "category": "productivity",
+    "price_usd": 5.49,
+    "rating": 4.3,
+    "sales": 2379,
+    "format": "Printable PDF",
+    "description": "Everything is organised so the first useful result takes minutes, not an evening. Examples are filled in throughout, because an empty template teaches nothing; you replace the sample data with yours as you go. No account or subscription is needed after purchase; the files are yours.",
+    "features": [
+      "Step-by-step setup guide with screenshots",
+      "Version history with plain-language change notes",
+      "Common mistakes section drawn from buyer questions",
+      "Print-friendly summary pages",
+      "Keyboard-first layout where the tool supports it"
+    ],
+    "includes": [
+      "Main file (Printable PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-11-02",
+    "changelog": [
+      "v1.5: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  },
+  {
+    "id": "P36",
+    "name": "Postgres Performance Notes",
+    "category": "programming",
+    "price_usd": 19.49,
+    "rating": 4.5,
+    "sales": 1897,
+    "format": "PDF",
+    "description": "Built for people who kept rebuilding the same system from scratch. Where a judgement call is needed, the guide shows the trade-off and the option most buyers pick, then lets you choose. Support is by email, usually answered within one working day.",
+    "features": [
+      "Checklists for the recurring weekly tasks",
+      "Print-friendly summary pages",
+      "Filled-in examples you can copy and edit",
+      "Keyboard-first layout where the tool supports it",
+      "Step-by-step setup guide with screenshots"
+    ],
+    "includes": [
+      "Main file (PDF)",
+      "Setup guide (PDF)",
+      "Free updates for 12 months"
+    ],
+    "compatibility": "See setup guide; no subscription required",
+    "updated": "2026-02-06",
+    "changelog": [
+      "v1.3: maintenance and example refresh"
+    ],
+    "faq": [
+      {
+        "q": "How do I receive it?",
+        "a": "Download link by email immediately after checkout."
+      }
+    ]
+  }
+]
